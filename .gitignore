@@ -1,0 +1,8 @@
+checkpoints/
+data/
+
+*.pt
+*.pkl
+*.log
+*.png
+*.svg
